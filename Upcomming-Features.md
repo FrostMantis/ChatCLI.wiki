@@ -24,6 +24,10 @@
    - Add light and dark mode themes.  
    - Include a settings menu for application customization.  
 
+8. **Support for 3d party clients**
+   - Add a system to verify and authorize 3d party clients.
+   
+
 ---
 
 ## Planned for Release
