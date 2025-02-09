@@ -1,58 +1,55 @@
-# Features List
+# **📅 Planned Features**
 
-## Planned for Beta
-1. **Enhanced Registration**  
-   - Email confirmation during the registration process.  
+## **🚀 Planned for Beta**
+1. **Enhanced Registration**
    - Automatic login immediately after successful registration.  
 
-2. **Account Recovery**  
-   - Option to reset password or update the registered email address.  
+2. **Account Recovery**
+   - Update the registered email address from the user profile.  
 
-3. **Group Chats** (Tentative)  
-   - Create and manage group conversations.  
+3. **Group Chats (Tentative)**  
+   - Create and manage group conversations with multiple users.  
 
-4. **Improved Chat Management**  
-   - Ability to delete individual chats.  
+4. **Improved Chat Management**
+   - Delete individual chat conversations from the chat list.  
 
 5. **User Account Management**  
-   - Option to delete user accounts.  
+   - Option to delete / disable user accounts permanently.  
 
 6. **User Moderation**  
-   - Block or unblock specific users.  
+   - Block or unblock specific users from messaging you.  
 
-7. **Customization**  
-   - Add light and dark mode themes.  
-   - Include a settings menu for application customization.  
+7. **Customization Options**  
+   - Add light and dark mode themes for better user experience.  
+   - Include a settings menu for chat and application customization.  
 
-8. **Support for 3d party clients**
-   - Add a system to verify and authorize 3d party clients.
-   
+8. **Support for Third-Party Clients**  
+   - Implement a system to verify and authorize third-party clients.  
 
 ---
 
-## Planned for Release
-- **Convenient Login**  
-  - Save login credentials for automatic login on application launch.  
+## **🎯 Planned for Official Release**
+1. **Convenient Login**
+   - Save login credentials for automatic login when launching the application.  
 
-- **Message Management**  
-  - Edit or delete previously sent messages.  
+2. **Message Management**
+   - Edit or delete previously sent messages in chat.  
 
-- **Read Receipts**  
-  - Notifications indicating when a message has been read by the recipient.  
+3. **Read Receipts**
+   - Notifications indicating when a message has been read by the recipient.  
 
-- **User Profiles**  
-  - View and customize individual user profiles.  
+4. **User Profiles**
+   - View and customize individual user profiles, including profile pictures and status messages.  
 
-- **Friend System**  
-  - Send and receive friend requests.  
-  - Email and push notifications for friend activity.  
+5. **Friend System**  
+   - Send and receive friend requests.  
+   - Get email and push notifications for friend activity and status updates.  
 
-- **Enhanced Security**  
-  - Implement two-factor authentication (2FA) for account protection.  
-  - Transition to HTTPS and WSS for secure communication.  
+6. **Enhanced Security**  
+   - Implement Two-Factor Authentication (2FA) for additional account protection.  
 
-- **Chat Archiving**  
-  - Archive old chats for better organization.  
+7. **Chat Archiving**  
+   - Archive old chats for easier navigation and organization.  
 
-- **User Activity Timeline**  
-  - Display a timeline of user activity, including messages, friend requests, and other interactions.
+8. **User Activity Timeline**  
+   - Display a timeline of user activity, including messages, friend requests, and other interactions.  
