@@ -1,19 +1,30 @@
-# Current Features  
+# **📘 Current Features**
 
-- **User Registration**:  
-  Create a new account by providing a username, password, and email address.  
+### **1️⃣ User Management**
+- **Registration**: Users can create accounts with a username, password, and email address.  
+- **Login**: Secure login using a **session token** for authenticated access.  
+- **Password Reset**: Users can reset their password through a **dedicated recovery system** using an email verification link.  
 
-- **User Login**:  
-  Access your account using your registered username and password.  
+---
 
-- **Chat Functionality**:  
-  - Initiate conversations with any user, whether for new or existing chats.  
-  - Open a chat to view the last 200 messages.  
+### **2️⃣ Messaging**
+- **Chat Creation**: Easily start a chat between two users.  
+- **Real-Time Messaging**: Send and receive messages instantly through **WebSocket communication**.  
+- **Encrypted Messages**: All message transmissions are encrypted during transmission to ensure user privacy and security.  
 
-- **Messaging**:  
-  - Send plain-text messages in real time.  
-  - Exit the chat at any time.  
+---
 
-- **Account Management**:  
-  - Log out securely from your account.  
-  - Exit the application when needed.  
+### **3️⃣ Account Management**
+- **Logout**: Log out from your account securely.  
+- **Automatic Data Cleanup**: `data.json` is cleared automatically when the application closes, keeping your local data clean and secure.  
+
+---
+
+### **4️⃣ Chat Interface**
+- **Real-Time Chat Display**: The second window displays all chat messages in real time.  
+- **Message Input**: The first window is where users compose and send messages.  
+
+---
+
+### **5️⃣ Notifications**
+- **Email Notifications**: Receive email notifications for password recovery, verification, and subscription updates.  
