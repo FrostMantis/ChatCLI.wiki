@@ -1,29 +1,27 @@
 # **📅 Planned Features**
 
 ## **🚀 Planned for Beta**
-1. **Enhanced Registration**
-   - Automatic login immediately after successful registration.  
 
-2. **Account Recovery**
+1. **Account Recovery**
    - Update the registered email address from the user profile.  
 
-3. **Group Chats (Tentative)**  
+2. **Group Chats (Tentative)**  
    - Create and manage group conversations with multiple users.  
 
-4. **Improved Chat Management**
+3. **Improved Chat Management**
    - Delete individual chat conversations from the chat list.  
 
-5. **User Account Management**  
+4. **User Account Management**  
    - Option to delete / disable user accounts permanently.  
 
-6. **User Moderation**  
+5. **User Moderation**  
    - Block or unblock specific users from messaging you.  
 
-7. **Customization Options**  
+6. **Customization Options**  
    - Add light and dark mode themes for better user experience.  
    - Include a settings menu for chat and application customization.  
 
-8. **Support for Third-Party Clients**  
+7. **Support for Third-Party Clients**  
    - Implement a system to verify and authorize third-party clients.  
 
 ---
