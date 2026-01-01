@@ -14,8 +14,7 @@ To use ChatCLI, you must:
 
 ## 3. **Account Registration and Security**  
 - You are responsible for maintaining the security of your account and session tokens.  
-- **Password Requirements**: Passwords must meet minimum security standards.  
-- **Alpha Version Note**: During the **Alpha phase**, inactive accounts or data may be deleted after the set alpha test period ends (see release notes). **Inactive accounts will not be removed** outside of this phase.  
+- **Password Requirements**: Passwords must meet minimum security standards.
 
 ---
 
@@ -28,9 +27,8 @@ When using ChatCLI, you agree **NOT** to:
 ---
 
 ## 5. **Data and Message Storage**  
-- **Messages are stored long-term** but are accessible only by the **server administrator** and the **server-side application**.  
-- **Messages are not encrypted** at this time. Please be cautious about sharing sensitive information.  
-- **Alpha Version Data Note**: During the **Alpha phase**, all user data, including messages, accounts, and settings, **may be deleted at any time** without prior notice.  
+- **Messages are stored long-term** but are accessible only by the **database root user** and the **server-side application**.  
+- **Messages are not encrypted** at this time. Please be cautious about sharing sensitive information.
 
 ---
 
