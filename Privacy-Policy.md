@@ -16,5 +16,5 @@ Non PII may be used to improve and work upon the service.
 ## 4. **Your Rights**
 You have the right to request: access to your personal data; a copy of your stored personal data; correction of your data if it is incomplete or inaccurate; deletion or restriction of your personal data.
 
-## 5. **Data Retention Practices*
+## 5. **Data Retention Practices**
 How long we keep information we collect about you depends on the type of information and how we store it.
